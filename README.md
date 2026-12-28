@@ -1,4 +1,4 @@
-﻿<div align="center">
+<div align="center">
 
 <img src="./assets/hero.svg" width="100%" alt="sam-toolforge"/>
 
@@ -9,7 +9,7 @@
 [![Domains](https://img.shields.io/badge/Domains-11-0EA5E9?style=flat-square)](#category-overview)
 [![Companion](https://img.shields.io/badge/Companion-sam--skillforge-8B5CF6?style=flat-square)](https://github.com/SAAD-MOMIN-37/sam-skillforge)
 
-[Category Overview](#category-overview) · [sam-skillforge (11,697+ Skills)](https://github.com/SAAD-MOMIN-37/sam-skillforge)
+[Category Overview](#category-overview) · [sam-skillforge (9,429 Skills)](https://github.com/SAAD-MOMIN-37/sam-skillforge)
 
 </div>
 
