@@ -4,10 +4,10 @@
 
 <br/>
 
-[![GitHub](https://img.shields.io/badge/GitHub-SAAD--MOMIN--37%2Fsam--toolforge-10B981?style=for-the-badge&logo=github)](https://github.com/SAAD-MOMIN-37/sam-toolforge)
-[![Tools](https://img.shields.io/badge/Curated_Tools-74-247BFF?style=for-the-badge)](#category-overview)
-[![Domains](https://img.shields.io/badge/Domains-11-0EA5E9?style=for-the-badge)](#category-overview)
-[![Companion](https://img.shields.io/badge/Companion-sam--skillforge-8B5CF6?style=for-the-badge)](https://github.com/SAAD-MOMIN-37/sam-skillforge)
+[![GitHub](https://img.shields.io/badge/GitHub-sam--toolforge-10B981?style=flat-square&logo=github)](https://github.com/SAAD-MOMIN-37/sam-toolforge)
+[![Tools](https://img.shields.io/badge/Curated_Tools-74-247BFF?style=flat-square)](#category-overview)
+[![Domains](https://img.shields.io/badge/Domains-11-0EA5E9?style=flat-square)](#category-overview)
+[![Companion](https://img.shields.io/badge/Companion-sam--skillforge-8B5CF6?style=flat-square)](https://github.com/SAAD-MOMIN-37/sam-skillforge)
 
 [Category Overview](#category-overview) · [sam-skillforge (11,697+ Skills)](https://github.com/SAAD-MOMIN-37/sam-skillforge)
 
