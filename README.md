@@ -9,7 +9,7 @@
 [![Domains](https://img.shields.io/badge/Domains-11-0EA5E9?style=flat-square)](#category-overview)
 [![Companion](https://img.shields.io/badge/Companion-sam--skillforge-8B5CF6?style=flat-square)](https://github.com/SAAD-MOMIN-37/sam-skillforge)
 
-[Category Overview](#category-overview) · [sam-skillforge (9,429 Skills)](https://github.com/SAAD-MOMIN-37/sam-skillforge)
+[Category Overview](#category-overview) · [sam-skillforge (9,994 Skills)](https://github.com/SAAD-MOMIN-37/sam-skillforge)
 
 </div>
 
@@ -191,7 +191,7 @@ git clone https://github.com/mrdoob/three.js
 
 For the **agent skills** that sit on top of these tools — organized the same way and linked into Claude Code, Gemini, Codex, Cursor and 40+ other agents with zero-duplicate Windows junctions — see the companion vault:
 
-👉 [**SAAD-MOMIN-37/sam-skillforge**](https://github.com/SAAD-MOMIN-37/sam-skillforge) · 9,429 skills across 12 domains
+👉 [**SAAD-MOMIN-37/sam-skillforge**](https://github.com/SAAD-MOMIN-37/sam-skillforge) · 9,994 skills across 12 domains
 
 ## Licence
 
