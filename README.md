@@ -15,6 +15,18 @@
 
 <br/>
 
+**74 hand-picked open-source tools — the engines behind the skills in [sam-skillforge](https://github.com/SAAD-MOMIN-37/sam-skillforge).** 3D and physics engines, video and audio libraries, UI and animation frameworks, AI builders and MCP servers, game backends, and self-hosted apps, each with a one-line description and a direct link.
+
+## Film
+
+<div align="center">
+  <a href="./assets/ToolForge-film.mp4"><img src="./assets/film.webp" width="100%" alt="sam-toolforge explainer: 74 curated tools counted across 11 domains, every domain as a bar, the curated-companion architecture, and the sam-skillforge companion"/></a>
+  <br/>
+  <sub><a href="./assets/ToolForge-film.mp4"><b>▶ Watch the full film</b></a> — <code>1920×1080</code> · 60 fps · with score · <sub>(the preview above loops silently)</sub></sub>
+</div>
+
+<br/>
+
 <div align="center"><img src="./assets/categories.svg" width="100%" alt="Category Breakdown"/></div>
 
 ---
@@ -166,3 +178,21 @@
 | [umami-software/umami](https://github.com/umami-software/umami) | Privacy-first web and product analytics platform. |
 | [paperless-ngx/paperless-ngx](https://github.com/paperless-ngx/paperless-ngx) | Open-source document management system. |
 
+---
+
+## How to use
+
+These are standalone open-source projects, not agent skills — clone or install each from its own repository. `sam-toolforge` is the index: find the engine you need by domain above, then follow its own README.
+
+```bash
+# example: pull in a tool you found here
+git clone https://github.com/mrdoob/three.js
+```
+
+For the **agent skills** that sit on top of these tools — organized the same way and linked into Claude Code, Gemini, Codex, Cursor and 40+ other agents with zero-duplicate Windows junctions — see the companion vault:
+
+👉 [**SAAD-MOMIN-37/sam-skillforge**](https://github.com/SAAD-MOMIN-37/sam-skillforge) · 9,429 skills across 12 domains
+
+## Licence
+
+This repository is an index of third-party open-source projects; each links to its own repository and keeps its own licence. The curation, descriptions and assets here are by [Saad Momin](https://github.com/SAAD-MOMIN-37).
