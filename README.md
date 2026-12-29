@@ -22,7 +22,7 @@
 <div align="center">
   <a href="./assets/ToolForge-film.mp4"><img src="./assets/film.webp" width="100%" alt="sam-toolforge explainer: 74 curated tools counted across 11 domains, every domain as a bar, the curated-companion architecture, and the sam-skillforge companion"/></a>
   <br/>
-  <sub><a href="./assets/ToolForge-film.mp4"><b>▶ Watch the full film</b></a> — <code>1920×1080</code> · narrated, with captions &amp; sound · <sub>(the preview above loops silently)</sub></sub>
+  <sub><a href="./assets/ToolForge-film.mp4"><b>▶ Watch the full film</b></a> — <code>1920×1080</code> · narrated · real repo &amp; git-clone terminal, motion graphics &amp; score · <sub>(the preview above loops silently)</sub></sub>
 </div>
 
 <br/>
